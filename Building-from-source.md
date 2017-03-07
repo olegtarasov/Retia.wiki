@@ -31,7 +31,7 @@ git clone https://github.com/Microsoft/vcpkg.git [vcpkg install dir]
 cd [vcpkg install dir]
 powershell -exec bypass scripts\bootstrap.ps1
 vcpkg integrate install
-vcpkg install gtest gtest:x64-windows
+vcpkg install gtest:x64-windows
 ```
 
 Restart Visual Studio if you had it open. Now you can build the test project.

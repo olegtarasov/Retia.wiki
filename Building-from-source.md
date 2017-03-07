@@ -35,3 +35,16 @@ vcpkg install gtest gtest:x64-windows
 ```
 
 Restart Visual Studio if you had it open. Now you can build the test project.
+
+### Building with Visual Studio 2017
+
+You can easily build Retia with Visual Studio 2017. All you need is to make sure that the following components are installed (under the “Individual Components” tab in the new installer).
+
+#### Compilers, build tools and runtimes
+* VC++ 2015.3 v140 toolset
+* C++/CLI support
+
+#### SDKs, libraries and frameworks
+* Windows 8.1 SDK
+
+When you have these components, you can build the solution as usual.

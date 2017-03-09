@@ -40,6 +40,8 @@ Restart Visual Studio if you had it open. Now you can build the test project.
 
 You can easily build Retia with Visual Studio 2017. All you need is to make sure that the following components are installed (under the “Individual Components” tab in the new installer).
 
+Due to a bug in `vcpkg` you can't build Cuda test project from VS 2017 right now. Just unload the project until the bug is fixed.
+
 #### Compilers, build tools and runtimes
 * VC++ 2015.3 v140 toolset
 * C++/CLI support

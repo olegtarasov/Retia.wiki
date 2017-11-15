@@ -13,9 +13,9 @@ The process is very simple: just build Retia.CPUOnly.sln and you are done :)
 You will need a couple of things to build Retia from source:
 
 * Visual Studio 2015 or 2017 (check prerequisites below).
-* CUDA Toolkit from NVidia. Get it [here](https://developer.nvidia.com/cuda-downloads).
-* CuDNN library. [Download](https://developer.nvidia.com/cudnn) (you will need to register a free account with NVidia).
-* Visual C++ and C++\CLI (comes with Visual Studio, just be sure to check appropriate boxes during installation).
+* CUDA Toolkit 9.0 from NVidia. Get it [here](https://developer.nvidia.com/cuda-downloads).
+* CuDNN 7 library. [Download](https://developer.nvidia.com/cudnn) (you will need to register a free account with NVidia).
+* Visual C++ (comes with Visual Studio, just be sure to check appropriate boxes during installation).
 
 ### Building CUDA tests
 
@@ -35,18 +35,3 @@ vcpkg install gtest:x64-windows
 ```
 
 Restart Visual Studio if you had it open. Now you can build the test project.
-
-### Building with Visual Studio 2017
-
-You can easily build Retia with Visual Studio 2017. All you need is to make sure that the following components are installed (under the “Individual Components” tab in the new installer).
-
-Due to a bug in `vcpkg` you can't build Cuda test project from VS 2017 right now. Just unload the project until the bug is fixed.
-
-#### Compilers, build tools and runtimes
-* VC++ 2015.3 v140 toolset
-* C++/CLI support
-
-#### SDKs, libraries and frameworks
-* Windows 8.1 SDK
-
-When you have these components, you can build the solution as usual.

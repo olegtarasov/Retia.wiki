@@ -12,7 +12,7 @@ The process is very simple: just build Retia.CPUOnly.sln and you are done :)
 
 You will need a couple of things to build Retia from source:
 
-* Visual Studio 2017 (check prerequisites below).
+* Visual Studio 2017.
 * CUDA Toolkit 10.0 from NVidia. Get it [here](https://developer.nvidia.com/cuda-downloads).
 * CuDNN 7 library. [Download](https://developer.nvidia.com/cudnn) (you will need to register a free account with NVidia).
 * Visual C++ (comes with Visual Studio, just be sure to check appropriate boxes during installation).
